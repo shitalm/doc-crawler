@@ -1,0 +1,4 @@
+#!/bin/bash
+# Crawl documentation websites
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+python "$DIR/main.py" "$@"

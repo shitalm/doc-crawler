@@ -1,0 +1,5 @@
+#!/bin/bash
+# Serve downloaded documentation
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+python "$DIR/main.py" "$@" --serve
+

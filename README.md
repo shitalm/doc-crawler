@@ -32,6 +32,19 @@ python main.py https://docs.example.com
 python main.py https://docs.example.com --serve
 ```
 
+### Using CLI Scripts
+
+```bash
+# Add bin to PATH (optional)
+export PATH="$PATH:$(pwd)/bin"
+
+# Crawl
+bin/crawl https://docs.example.com
+
+# Serve
+bin/serve https://docs.example.com
+```
+
 ## Usage
 
 ### Download Documentation
